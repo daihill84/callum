@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="J&amp;C Gardening &amp; Maintenance - Professional grass cutting, hedge trimming, gutter cleaning, patio cleaning &amp; more in Glynneath &amp; surrounding areas. Local, reliable &amp; affordable. Free quotes.">
+    <title>J&amp;C Gardening &amp; Maintenance | Glynneath</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        h1, h2 { font-family: 'Playfair Display', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+        .nav-link { transition: all 0.3s; }
+        .nav-link:hover { color: #166534; transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-leaf text-4xl text-emerald-700"></i>
+                <div>
+                    <span class="text-2xl font-bold tracking-tight text-emerald-800">J&amp;C</span>
+                    <span class="text-xl font-medium text-stone-600">Gardening</span>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-lg font-medium">
+                <a href="#" class="nav-link text-stone-700">Home</a>
+                <a href="#services" class="nav-link text-stone-700">Services</a>
+                <a href="#about" class="nav-link text-stone-700">About</a>
+                <a href="#gallery" class="nav-link text-stone-700">Gallery</a>
+                <a href="#contact" class="nav-link text-stone-700">Contact</a>
+            </div>
+            
+            <a href="#contact" 
+               class="bg-emerald-700 hover:bg-emerald-800 text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-phone"></i>
+                FREE QUOTE
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h1 class="text-6xl md:text-7xl font-bold leading-tight mb-4">
+                Local Gardening &amp; Maintenance<br>in Glynneath &amp; the Neath Valley
+            </h1>
+            <p class="text-2xl md:text-3xl mb-10 max-w-2xl mx-auto">
+                Grass cutting • Hedge trimming • Gutter &amp; patio cleaning • Small tree work • More
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#contact" 
+                   class="bg-white text-emerald-800 hover:bg-emerald-100 text-2xl font-semibold px-12 py-6 rounded-2xl shadow-xl flex items-center justify-center gap-4 transition-all">
+                    <i class="fa-solid fa-leaf"></i>
+                    GET YOUR FREE QUOTE TODAY
+                </a>
+                <a href="tel:07812345678" 
+                   class="border-2 border-white hover:bg-white/20 text-2xl font-semibold px-10 py-6 rounded-2xl flex items-center gap-3 transition-all">
+                    <i class="fa-solid fa-phone"></i>
+                    CALL CALLUM NOW
+                </a>
+            </div>
+            <p class="mt-10 text-lg opacity-90">✅ Fully insured • ✅ Local Glynneath lad • ✅ Same-day quotes</p>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center">
+            <p class="text-xs tracking-widest mb-2">SCROLL TO SEE SERVICES</p>
+            <i class="fa-solid fa-chevron-down animate-bounce text-3xl"></i>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="bg-emerald-100 text-emerald-700 text-sm font-bold px-5 py-2 rounded-full">EST. 2025 • GLYNNEATH</span>
+                    <h2 class="text-5xl font-bold mt-6 leading-tight">Hi, I'm Callum Jones</h2>
+                    <p class="text-2xl text-stone-600 mt-4">Owner of J&amp;C Gardening &amp; Maintenance</p>
+                    
+                    <div class="mt-10 space-y-8 text-lg">
+                        <div class="flex gap-6">
+                            <i class="fa-solid fa-check text-emerald-600 text-3xl mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Proudly local</p>
+                                <p class="text-stone-600">Born and raised in the Neath Valley. I know every garden in Glynneath, Resolven, Blaengwrach and Crynant.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <i class="fa-solid fa-check text-emerald-600 text-3xl mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Reliable &amp; honest</p>
+                                <p class="text-stone-600">No job too small. I turn up on time, work hard, and leave your garden looking spotless.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <i class="fa-solid fa-check text-emerald-600 text-3xl mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Fully equipped &amp; insured</p>
+                                <p class="text-stone-600">Modern tools, professional strimmers, hedge cutters and pressure washers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://picsum.photos/id/1016/800/900" 
+                         alt="Callum Jones - J&amp;C Gardening Glynneath"
+                         class="rounded-3xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-8 rounded-3xl shadow-xl max-w-[240px]">
+                        <p class="text-emerald-700 text-6xl font-bold">100+</p>
+                        <p class="text-stone-600">Happy customers in the first few months</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-emerald-700 font-bold text-xl">WHAT WE DO</span>
+                <h2 class="text-5xl font-bold mt-3">Our Services</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-scissors text-5xl text-emerald-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Grass Cutting &amp; Lawn Maintenance</h3>
+                    <p class="text-stone-600">Regular mowing, edging, feeding and lawn care. Stripes or just neat and tidy — your choice.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-tree text-5xl text-emerald-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Hedge Trimming &amp; Small Tree Work</h3>
+                    <p class="text-stone-600">Neat hedge cutting, pruning and shaping. Safe removal of small trees and overhanging branches.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-broom text-5xl text-emerald-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Patio Cleaning &amp; Re-Pointing</h3>
+                    <p class="text-stone-600">Pressure washing, algae removal and professional re-pointing so your patio looks brand new again.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-house-chimney text-5xl text-emerald-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-3">Gutter Cleaning</h3>
+                    <p class="text-stone-600">Clearing leaves, moss and debris. Fast, safe and leaves your gutters flowing perfectly.</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow">
+                    <i class="fa-solid fa-spray-can text-5xl text-emerald-600 mb-6"></i>
+                    <h3 class="text-2xl font-semibold mb-3">General Garden Maintenance</h3>
+                    <p class="text-stone-600">Weeding, tidying, seasonal clear-ups — whatever your garden needs, we’ve got you covered.</p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card bg-white p-8 rounded-3xl shadow border-2 border-dashed border-emerald-200 flex items-center justify-center text-center">
+                    <div>
+                        <i class="fa-solid fa-plus text-4xl text-emerald-600 mb-4"></i>
+                        <p class="font-semibold text-xl">Got a different job?</p>
+                        <p class="text-stone-600">Just ask! We’re happy to help with almost anything garden-related.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold mb-12">Why Glynneath chooses J&amp;C</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-emerald-50 p-8 rounded-3xl">
+                    <i class="fa-solid fa-clock text-5xl text-emerald-700 mb-4"></i>
+                    <p class="font-semibold">Same-day or next-day quotes</p>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-3xl">
+                    <i class="fa-solid fa-hand-holding-dollar text-5xl text-emerald-700 mb-4"></i>
+                    <p class="font-semibold">Competitive local prices</p>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-3xl">
+                    <i class="fa-solid fa-shield-halved text-5xl text-emerald-700 mb-4"></i>
+                    <p class="font-semibold">Fully insured</p>
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-3xl">
+                    <i class="fa-solid fa-star text-5xl text-emerald-700 mb-4"></i>
+                    <p class="font-semibold">100% satisfaction guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY TEASER -->
+    <section id="gallery" class="py-20 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-baseline mb-10">
+                <h2 class="text-5xl font-bold">Recent Work in Glynneath</h2>
+                <a href="#" class="text-emerald-700 font-semibold flex items-center gap-2 hover:gap-4 transition-all">
+                    See full gallery <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <img src="https://picsum.photos/id/1015/600/600" class="rounded-3xl shadow-md hover:scale-105 transition-all">
+                <img src="https://picsum.photos/id/133/600/600" class="rounded-3xl shadow-md hover:scale-105 transition-all">
+                <img src="https://picsum.photos/id/201/600/600" class="rounded-3xl shadow-md hover:scale-105 transition-all">
+                <img src="https://picsum.photos/id/251/600/600" class="rounded-3xl shadow-md hover:scale-105 transition-all">
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section id="contact" class="py-20 bg-emerald-900 text-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-bold">Ready for a tidy garden?</h2>
+                <p class="text-2xl mt-4 opacity-90">Call Callum today for a no-obligation quote</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact details -->
+                <div class="space-y-8">
+                    <div class="flex items-start gap-6">
+                        <i class="fa-solid fa-phone text-4xl mt-1"></i>
+                        <div>
+                            <p class="text-xl font-semibold">Call or WhatsApp Callum</p>
+                            <a href="tel:07812345678" class="text-4xl font-bold text-emerald-300 hover:text-white transition-colors">07812 345 678</a>
+                            <p class="text-emerald-300 mt-1">(replace with your real number)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-6">
+                        <i class="fa-solid fa-envelope text-4xl mt-1"></i>
+                        <div>
+                            <p class="text-xl font-semibold">Email us</p>
+                            <a href="mailto:jc.gardening.glynneath@gmail.com" class="text-2xl font-medium text-emerald-300 hover:text-white">jc.gardening.glynneath@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <p class="text-xl font-semibold mb-3">We cover:</p>
+                        <p class="text-lg">Glynneath • Resolven • Blaengwrach • Crynant • Neath Valley &amp; surrounding areas</p>
+                    </div>
+                </div>
+                
+                <!-- Simple form -->
+                <form action="https://formspree.io/f/your-form-id-here" method="POST" class="bg-white/10 backdrop-blur-lg p-8 rounded-3xl">
+                    <input type="text" name="name" placeholder="Your name" required
+                           class="w-full mb-5 bg-white/10 border border-white/30 rounded-2xl px-6 py-5 text-white placeholder:text-white/70 focus:outline-none">
+                    <input type="tel" name="phone" placeholder="Phone number" required
+                           class="w-full mb-5 bg-white/10 border border-white/30 rounded-2xl px-6 py-5 text-white placeholder:text-white/70 focus:outline-none">
+                    <textarea name="message" rows="4" placeholder="Tell us about your garden..." 
+                              class="w-full mb-8 bg-white/10 border border-white/30 rounded-2xl px-6 py-5 text-white placeholder:text-white/70 focus:outline-none"></textarea>
+                    
+                    <button type="submit"
+                            class="w-full bg-white text-emerald-900 hover:bg-emerald-100 font-bold text-xl py-6 rounded-2xl transition-all">
+                        SEND MESSAGE → GET QUOTE IN 24H
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-leaf text-4xl text-emerald-500"></i>
+                    <div class="text-3xl font-bold">J&amp;C Gardening &amp; Maintenance</div>
+                </div>
+                
+                <div class="text-center md:text-right">
+                    <p class="text-stone-400">Proudly serving Glynneath &amp; the Neath Valley since 2025</p>
+                    <p class="text-emerald-400 mt-4">© Callum Jones • All rights reserved</p>
+                </div>
+                
+                <div class="flex gap-6 text-2xl">
+                    <a href="#" class="hover:text-emerald-400"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            
+            <!-- Google Maps placeholder -->
+            <div class="mt-16 border-t border-white/10 pt-10">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.123456789!2d-3.612345!3d51.712345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x486e5f1234567890%3A0xabcdef123456!2sGlynneath%2C%20Neath%20Port%20Talbot!5e0!3m2!1sen!2suk!4v1690000000000" 
+                        width="100%" height="300" style="border:0; border-radius:20px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp / Call button -->
+    <a href="tel:07812345678" 
+       class="fixed bottom-6 right-6 bg-emerald-700 text-white w-16 h-16 rounded-3xl shadow-2xl flex items-center justify-center text-3xl hover:bg-emerald-600 transition-all z-50">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+    <script>
+        // Tailwind script already loaded via CDN
+        console.log('%c✅ J&amp;C Gardening &amp; Maintenance website ready!', 'color:#10b981; font-size:16px; font-weight:bold');
+        
+        // Simple mobile menu toggle (you can expand later)
+        console.log('Replace phone number, email, and images with your own before going live!');
+    </script>
+</body>
+</html>
